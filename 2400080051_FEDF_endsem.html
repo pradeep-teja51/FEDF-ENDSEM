@@ -1,0 +1,33 @@
+export default function Home() {
+  // 1) JSON OBJECT
+  const student = {
+    name: "Raj",
+    rollNo: "3541256",
+    department: "AIDS",
+    image: "/raj.jpg",
+  };
+
+  return (
+    <div style={{
+      maxWidth: "400px",
+      margin: "40px auto",
+      padding: "20px",
+      border: "1px solid #ddd",
+      borderRadius: "10px",
+      textAlign: "center",
+      fontFamily: "Arial"
+    }}>
+      {/* 3) DISPLAY IMAGE */}
+      <img 
+        src={student.image} 
+        alt="Student" 
+        style={{ width: "150px", borderRadius: "10px", marginBottom: "20px" }}
+      />
+
+      {/* 2) DISPLAY STUDENT DETAILS */}
+      <h2>{student.name}</h2>
+      <p><strong>Roll Number:</strong> {student.rollNo}</p>
+      <p><strong>Department:</strong> {student.department}</p>
+    </div>
+  );
+}
